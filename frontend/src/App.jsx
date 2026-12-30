@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import './App.css'
-const API = 'http://127.0.0.1:8000'
+const API = 'https://ai-study-assistant-api-538e.onrender.com'
 
 const tools = [
   { icon: '🤖', title: 'AI Chat Tutor', desc: 'Ask questions and understand difficult topics.', color: 'purple' },
